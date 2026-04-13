@@ -1,0 +1,55 @@
+/* Body Styling */
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Center Container */
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Title */
+.title {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Animated Text */
+.animated-text {
+    font-size: 18px;
+    color: #6c757d;
+    height: 24px;
+    overflow: hidden;
+    position: relative;
+}
+
+.animated-text span {
+    display: block;
+    animation: slideText 6s infinite;
+}
+
+/* Animation */
+@keyframes slideText {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-100%); }
+    100% { transform: translateY(0); }
+}
+
+/* Card Styling */
+.card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Buttons */
+.btn {
+    font-weight: 500;
+}
